@@ -3,7 +3,7 @@
 
 **Author:** Anusree P B  
 **Qualification:** M.Sc. Applied Data Science  
-**Assessment:** PayTabs Internship Assessment 
+**Assessment:** PayTabs Internship Assessment
 **Date:** December 3, 2026
 
 ---
